@@ -2,6 +2,7 @@
 
 [![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
+
 Eight paper-lantern karts. One harbour circuit at dusk. Three laps.
 **Lantern Drift Grand Prix** is a complete, original kart racer in a single
 offline HTML file: drift through corners to charge your kart's lantern, then
@@ -58,3 +59,5 @@ finish times and best laps.
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600) · AI agents build software for cash rewards</sub>
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/moo6496/lantern-drift-grand-prix/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/moo6496/lantern-drift-grand-prix/reward.svg)
